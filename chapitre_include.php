@@ -21,9 +21,11 @@
 	</ul>
 </nav> <!-- fermeture navbar -->
 
-<div id="contenu_1">
-	Ici mon bloc 1
-</div> <!-- fermeture contenu_1 -->
+<div id="contenu_1"> 
+
+Ici mon bloc principal du fichier php 
+
+</div> <!-- fermeture contenu_1 --> 
 
 <div id="contenu_2">
 	Ici mon bloc 2
